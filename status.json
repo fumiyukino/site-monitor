@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-26 12:49 JST",
+  "checked_at": "2026-12-27 12:24 JST",
   "sites": [
     {
       "name": "宿命鑑定所",
       "url": "https://shukukan.net/",
       "state": "正常",
       "http": "200",
-      "ms": 1506,
-      "ssl_days": 86,
+      "ms": 491,
+      "ssl_days": 85,
       "note": ""
     },
     {
@@ -15,8 +15,8 @@
       "url": "https://internpath.net/login_76603",
       "state": "正常",
       "http": "200",
-      "ms": 1549,
-      "ssl_days": 81,
+      "ms": 634,
+      "ssl_days": 80,
       "note": ""
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://internpath.jp/",
       "state": "正常",
       "http": "200",
-      "ms": 961,
-      "ssl_days": 47,
+      "ms": 475,
+      "ssl_days": 46,
       "note": ""
     },
     {
@@ -33,8 +33,8 @@
       "url": "https://www.crecom.co.jp/",
       "state": "正常",
       "http": "200",
-      "ms": 699,
-      "ssl_days": 25,
+      "ms": 492,
+      "ssl_days": 84,
       "note": ""
     },
     {
@@ -42,8 +42,8 @@
       "url": "https://asovi.jp/login.php",
       "state": "正常",
       "http": "200",
-      "ms": 303,
-      "ssl_days": 56,
+      "ms": 505,
+      "ssl_days": 55,
       "note": ""
     },
     {
@@ -51,8 +51,8 @@
       "url": "https://rensta.jp/",
       "state": "正常",
       "http": "401",
-      "ms": 246,
-      "ssl_days": 53,
+      "ms": 151,
+      "ssl_days": 52,
       "note": ""
     }
   ]
